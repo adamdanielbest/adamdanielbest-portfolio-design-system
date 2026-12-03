@@ -31,6 +31,7 @@
       document.body.className = doc.body.className;
       if (push) history.pushState({ url }, doc.title, url);
       window.scrollTo(0, 0);
+      document.dispatchEvent(new CustomEvent('routechange'));
     } catch {
       window.location.href = url;
     }

@@ -3,6 +3,7 @@ import './lightbox.js';
 import { loadTimeline } from './timeline.js';
 
 loadTimeline();
+document.addEventListener('routechange', loadTimeline);
 
 // Auto-collapse the desktop sidebar when viewport drops below lg (1024px).
 // Only acts if the sidebar is currently open (not already collapsed).
