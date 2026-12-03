@@ -1,0 +1,45 @@
+[
+  {
+    "company": "giffgaff",
+    "title": "Product Designer",
+    "start": 2023,
+    "end": null,
+    "current": true
+  },
+  {
+    "company": "Lickd",
+    "title": "Product Designer",
+    "start": 2020,
+    "end": 2023
+  },
+  {
+    "company": "HubbleHQ",
+    "title": "Product Designer",
+    "start": 2019,
+    "end": 2020
+  },
+  {
+    "company": "Ordre.com",
+    "title": "UI Designer",
+    "start": 2019,
+    "end": 2019
+  },
+  {
+    "company": "Harrods",
+    "title": "Lead Digital Designer",
+    "start": 2018,
+    "end": 2019
+  },
+  {
+    "company": "Boutique 1",
+    "title": "Digital Designer",
+    "start": 2017,
+    "end": 2018
+  },
+  {
+    "company": "Burberry",
+    "title": "Digital Designer & Creative Technologist",
+    "start": 2009,
+    "end": 2017
+  }
+]
